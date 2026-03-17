@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment (IMPORTANT)
+venv/
+env/
+.venv/
+
+# Environment variables (if you use later)
+.env
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database files (if local)
+*.sqlite3
+*.db
+
+# Dataset (optional - ignore if large or sensitive)
+dataset/
+
+# Temporary files
+*.tmp
+*.temp
+
+# User-specific files
+user.txt
+
+# Images (optional - if not required)
+*.jpg
+*.png
